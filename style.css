@@ -3,7 +3,7 @@
 }
 body {
  font-family: Arial, sans-serif;
- background-color: #d58deb;
+ background-color: #8a36cf;
  color: #3600b3;
  margin: 0;
  padding: 0;
@@ -11,7 +11,7 @@ body {
 
 header {
  background-color: #36007e;
- color: #da9af8;
+ color: #8a36cf;
  text-align: center;
  padding: 40px 20px;
 }
@@ -53,7 +53,7 @@ ul {
 }
 
 footer {
- background-color: #1a1a1a;
+ background-color:#36007e;
  color: #cccccc;
  text-align: center;
  padding: 20px;
